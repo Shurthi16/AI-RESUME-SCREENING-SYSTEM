@@ -1,0 +1,13 @@
+Technical Skills Match
+
+Required Skills → Present in Resume
+
+Python, Java, C++ ✅
+
+Machine Learning & Deep Learning ✅
+
+CNN, LSTM, Transformers ✅
+
+Web Development (React, Node.js, MongoDB) ✅
+
+Cloud & GenAI exposure (AWS, GCP, Salesforce) ✅

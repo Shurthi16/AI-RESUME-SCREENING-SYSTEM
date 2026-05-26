@@ -1,0 +1,5 @@
+streamlit==1.30.0
+pdfplumber==0.11.0
+scikit-learn==1.4.0
+pandas==2.1.4
+numpy==1.26.4
